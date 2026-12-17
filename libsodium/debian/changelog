@@ -1,3 +1,11 @@
+libsodium26 (1.0.22+20261216) resolute; urgency=medium
+
+  * Package libsodium 1.0.22 (20261216 upstream release; rules from
+    LoLTech-Development/loltech-
+    ppa@4f8b61aff8a29c48a665e623def118ab2f9430cf)
+
+ -- Vlad Pascu <package.admin@loltech.ro>  Thu, 17 Dec 2026 07:36:07 +0000
+
 libsodium26 (1.0.22+20261212) resolute; urgency=medium
 
   * Package libsodium 1.0.22 (20261212 upstream release; rules from
